@@ -34,6 +34,8 @@ def output_path() -> Path:
 
 
 def main() -> None:
+    # The dog denies everything; the program, at least, is honest:
+    # it ships exactly the artwork beside it, nothing regenerated.
     data = validate(SOURCE)
     path = output_path()
     path.parent.mkdir(parents=True, exist_ok=True)
